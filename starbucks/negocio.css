@@ -1,0 +1,166 @@
+/* RESET */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body{
+    background:#f8f8f8;
+    color:#333;
+}
+
+/* HEADER */
+header{
+    background:linear-gradient(135deg,#006241,#1e8c5a);
+    color:white;
+    text-align:center;
+    padding:60px 20px;
+}
+
+header h1{
+    font-size:3rem;
+    margin-bottom:10px;
+}
+
+header p{
+    font-size:1.2rem;
+}
+
+/* MENÚ */
+nav{
+    background:white;
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    padding:15px;
+    box-shadow:0 2px 10px rgba(0,0,0,0.1);
+    position:sticky;
+    top:0;
+    z-index:100;
+}
+
+nav a{
+    text-decoration:none;
+    color:#006241;
+    font-weight:bold;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:#00a862;
+}
+
+/* BANNER */
+.banner{
+    height:400px;
+    background:url("https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=1600&q=80");
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:white;
+    position:relative;
+}
+
+.banner::before{
+    content:"";
+    position:absolute;
+    inset:0;
+    background:rgba(0,0,0,0.45);
+}
+
+.banner h2,
+.banner p,
+.banner button{
+    position:relative;
+    z-index:2;
+}
+
+.banner h2{
+    font-size:3rem;
+    margin-bottom:15px;
+}
+
+.banner p{
+    font-size:1.2rem;
+    margin-bottom:20px;
+}
+
+.banner button{
+    padding:12px 30px;
+    border:none;
+    border-radius:30px;
+    background:#006241;
+    color:white;
+    cursor:pointer;
+    font-size:1rem;
+    transition:.3s;
+}
+
+.banner button:hover{
+    background:#00a862;
+    transform:scale(1.05);
+}
+
+/* SECCIONES */
+section{
+    padding:60px 8%;
+}
+
+section h2{
+    text-align:center;
+    color:#006241;
+    margin-bottom:40px;
+    font-size:2.2rem;
+}
+
+/* PRODUCTOS */
+.productos{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:30px;
+}
+
+.card{
+    background:white;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.card img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+}
+
+.card h3{
+    color:#006241;
+    padding:15px 20px 5px;
+}
+
+.card p{
+    padding:0 20px;
+    color:#666;
+}
+
+.card span{
+    display:block;
+    padding:15px 20px 20px;
+    color:#00a862;
+    font-weight:bold;
+    font-size:1.2rem;
+}
+
+
+
